@@ -4,41 +4,23 @@ Hello! My name is **Thomas**. You will find here all my academic and personal pr
 
 - 🎓 I'm in my last engineer year at EFREI Paris.
 - 🌱 I'm currently learning **Cybersecurity** and **SOC Analyst** skills during my apprenticeship (SIEM, threat detection, incident response).
-- 🖥️ I'm building and maintaining my own **Home Lab** to practice system administration, networking and blue team skills (see below).
-- 📜 Preparing the **CCDL1** certification (Blue Team / SOC) and a foundational **Linux Foundation** certification.
-- 🔭 I'm currently working on [*CodeCrafters*](https://app.codecrafters.io) project and [*TryHackMe*](https://tryhackme.com/).
+- 🖥️ I'm building and maintaining my own **Home Lab** to practice system administration, networking (Dell PowerEdge R630 with Proxmox).
+- 📜 Preparing the **CCDL1** certification.
+- 🔭 I'm currently working on a rag-based project named "Info-Banque" for the Société Générale..
 - 📫 How to reach me : thomasnicolle@protonmail.com or [LinkedIn](https://www.linkedin.com/in/thomas-nicolle-839478195/).
-
----
-
-### 🧪 Home Lab Project
-
-My personal lab, used to practice system administration, networking, virtualization and blue team monitoring:
-
-- 🖴 **Server**: Dell PowerEdge R630 (virtualization host)
-- 🔋 **Power redundancy**: dual UPS setup for high availability
-- 🔥 **Firewall / Routing**: OPNsense
-- 🔐 **Remote access**: OpenVPN / WireGuard site-to-site & road warrior
-- 📊 **Monitoring / SIEM**: ELK Stack (log ingestion, dashboards, detection rules)
 
 ---
 
 ### Languages and Tools :
 
-#### 🛡️ CYBERSECURITY / SOC ANALYST
+#### 🛡️ CYBERSECURITY
 
 <span>
   <a href='https://www.elastic.co/elastic-stack'><img src='https://cdn.simpleicons.org/elasticsearch/005571' width='50'></a>
   <a href='https://www.elastic.co/kibana'><img src='https://cdn.simpleicons.org/kibana/005571' width='50'></a>
-  <a href='https://www.elastic.co/guide/en/elasticsearch/reference/current/esql.html'><img src='https://cdn.simpleicons.org/elastic/005571' width='50'></a>
-  <a href='https://attack.mitre.org/'><img src='https://img.shields.io/badge/MITRE%20ATT%26CK-A31621?style=for-the-badge&logoColor=white' height='28'></a>
   <a href='https://www.wireshark.org/'><img src='https://cdn.simpleicons.org/wireshark/1679A7' width='50'></a>
-  <a href='https://www.kali.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/kalilinux/kalilinux-original.svg' width='50'></a>
   <a href='https://tryhackme.com/'><img src='https://cdn.simpleicons.org/tryhackme/162032' width='50'></a>
-  <a href='https://www.hackthebox.com/'><img src='https://cdn.simpleicons.org/hackthebox/9FEF00' width='50'></a>
 </span>
-
-*(Pentest Junior: reconnaissance, énumération, exploitation de base, reporting)*
 
 #### ⚙️ SYSTEM ADMINISTRATION
 
@@ -78,24 +60,7 @@ My personal lab, used to practice system administration, networking, virtualizat
   <a href='https://www.c-language.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg' width='50'></a>
   <a href='https://isocpp.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg' width='50'></a>
   <a href='https://www.java.com/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg' width='50'></a>
-  <a href='https://symfony.com/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/symfony/symfony-original.svg' width='50'></a>
-</span>
-
-#### DBMS
-
-<span>
-  <a href='https://www.oracle.com/database/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg' width='50'></a>
-  <a href='https://www.mongodb.com/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg' width='50'></a>
-  <a href='https://www.postgresql.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg' width='50'></a>
-</span>
-
-#### OPERATING SYSTEM
-
-<span>
-  <a href='https://ubuntu.com/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-plain.svg' width='50'></a>
-  <a href='https://www.debian.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/debian/debian-original.svg' width='50'></a>
-  <a href='https://fedoraproject.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/fedora/fedora-original.svg' width='50'></a>
-  <a href='https://www.kali.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/kalilinux/kalilinux-original.svg' width='50'></a>
+  <a href='https://symfony.com/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/symfony/symfony-original.svg' width='1'></a>
 </span>
 
 #### ARTIFICIAL INTELLIGENCE
@@ -105,4 +70,5 @@ My personal lab, used to practice system administration, networking, virtualizat
   <a href='https://www.tensorflow.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg' width='50'></a>
   <a href='https://pytorch.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg' width='50'></a>
   <a href='https://pandas.pydata.org/'><img src='https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg' width='50'></a>
+  <a href='https://www.llamaindex.ai/'><img src='https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/llamaindex-color.svg' width='50'></a>
 </span>
